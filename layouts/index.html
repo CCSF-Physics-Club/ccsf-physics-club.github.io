@@ -1,19 +1,13 @@
 {{ define "main" }}
-<div class="home-wide">
-  {{ partial "home-ticker.html" . }}
+  <p class="welcome-line">Welcome to our website!</p>
 
-  <div class="home-intro">
-    <div class="home-gif">
-      <img src="{{ "images/atom-loop.gif" | relURL }}" alt="Atom loop">
-    </div>
-    <div class="home-intro-text">
-      <p class="welcome-line">Welcome to our website!</p>
-      <div class="home-content">
-        {{ .Content }}
-      </div>
-    </div>
+  <div class="home-gif">
+    <img src="{{ "images/atom-loop.gif" | relURL }}" alt="Atom loop">
+  </div>
+
+  <div class="home-content">
+    {{ .Content }}
   </div>
 
   {{ partial "home-flyers.html" . }}
-</div>
 {{ end }}

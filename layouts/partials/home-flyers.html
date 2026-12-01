@@ -1,49 +1,35 @@
 {{ with hugo.Data.flyers }}
-<section id="home-flyers" class="home-rail">
-  <div class="rail-head">
-    <h3>Events and Partnerships</h3>
-    <div class="rail-controls">
-      <button type="button" id="railPrev" aria-label="Previous flyers">&#8592;</button>
-      <button type="button" id="railNext" aria-label="Next flyers">&#8594;</button>
-    </div>
-  </div>
-  <div class="rail-track" id="railTrack">
+<div id="home-flyers" class="home-flyers">
+  <h3>Events and Partnerships</h3>
+  <div class="home-flyer-list">
     {{ range . }}
-    <div class="rail-card"{{ with .expires }} data-expires="{{ . }}"{{ end }}>
-      {{ with .link }}<a href="{{ . }}">{{ end }}<img src="{{ .image | relURL }}" alt="{{ .alt }}">{{ if .link }}</a>{{ end }}
-      <div class="rail-caption">{{ .caption | safeHTML }}</div>
+    <div class="home-flyer"{{ with .expires }} data-expires="{{ . }}"{{ end }}>
+      <div class="event-divider">・。.・゜★・.・。.・゜★・.・。.・゜★・.・。.・゜★・.・。.・゜★・.・。.・゜★・.</div>
+      <div class="event-preview">
+        <div class="event-preview-caption">{{ .caption | safeHTML }}</div>
+        {{ with .link }}<a href="{{ . }}">{{ end }}<img src="{{ .image | relURL }}" alt="{{ .alt }}">{{ if .link }}</a>{{ end }}
+      </div>
     </div>
     {{ end }}
   </div>
-</section>
+</div>
 <script>
 (function() {
   var section = document.getElementById('home-flyers');
-  var track = document.getElementById('railTrack');
-  var prev = document.getElementById('railPrev');
-  var next = document.getElementById('railNext');
-  if (!section || !track) return;
+  if (!section) return;
   var today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' });
-  track.querySelectorAll('.rail-card').forEach(function(c) {
-    var exp = c.getAttribute('data-expires');
-    if (exp && exp < today) c.remove();
+  section.querySelectorAll('.home-flyer').forEach(function(f) {
+    var exp = f.getAttribute('data-expires');
+    if (exp && exp < today) f.remove();
   });
-  if (track.querySelectorAll('.rail-card').length === 0) {
+  var visible = section.querySelectorAll('.home-flyer');
+  if (visible.length === 0) {
     section.style.display = 'none';
     return;
   }
-  function update() {
-    var max = track.scrollWidth - track.clientWidth;
-    prev.parentNode.style.visibility = max > 2 ? 'visible' : 'hidden';
-    prev.disabled = track.scrollLeft <= 2;
-    next.disabled = track.scrollLeft >= max - 2;
-  }
-  prev.addEventListener('click', function() { track.scrollBy({ left: -track.clientWidth, behavior: 'smooth' }); });
-  next.addEventListener('click', function() { track.scrollBy({ left: track.clientWidth, behavior: 'smooth' }); });
-  track.addEventListener('scroll', update);
-  window.addEventListener('resize', update);
-  window.addEventListener('load', update);
-  update();
+  visible.forEach(function(f, i) {
+    if (i % 2 === 1) f.querySelector('.event-preview').classList.add('event-preview-reverse');
+  });
 })();
 </script>
 {{ end }}
