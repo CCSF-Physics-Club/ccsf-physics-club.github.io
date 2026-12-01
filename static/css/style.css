@@ -784,3 +784,8 @@ li {
     grid-template-columns: 1fr;
   }
 }
+
+.home-flyers-rule {
+  border-bottom: 1px solid #111111;
+  margin: 0 0 1.5rem;
+}

@@ -1,6 +1,6 @@
 {{ with hugo.Data.flyers }}
 <div id="home-flyers" class="home-flyers">
-  <h3>Events and Partnerships</h3>
+  <div class="home-flyers-rule"></div>
   <div class="home-flyer-list">
     {{ range . }}
     <div class="home-flyer"{{ with .expires }} data-expires="{{ . }}"{{ end }}>
