@@ -8,8 +8,8 @@ body {
   max-width: 900px;
   margin: 0 auto;
   padding: 0;
-  background: #111111;
-  color: #ffffff;
+  background: #000000;
+  color: #00ff00;
   line-height: 1.8;
   letter-spacing: 0.3px;
 }
@@ -25,7 +25,7 @@ h1 {
 
 h2 {
   font-size: 1.1rem;
-  border-bottom: 1px solid #ffffff;
+  border-bottom: 1px solid #00ff00;
   padding: 2rem 0 1rem;
   margin: 0 0 1.5rem;
 }
@@ -33,22 +33,22 @@ h2 {
 h3 {
   font-size: 1.05rem;
   font-weight: 700;
-  color: #ffffff;
+  color: #00ff00;
 }
 
 header {
-  border-bottom: 1px solid #ffffff;
+  border-bottom: 1px solid #00ff00;
   padding: 2rem 2rem 1.5rem;
 }
 
 header h1 a {
   text-decoration: none;
-  color: #ffffff;
+  color: #00ff00;
 }
 
 .nav-grid {
   display: flex;
-  border: 1px solid #ffffff;
+  border: 1px solid #00ff00;
   margin-top: 1.5rem;
 }
 
@@ -56,11 +56,11 @@ header h1 a {
   flex: 1;
   text-align: center;
   padding: 0.8rem 0.5rem;
-  color: #ffffff;
+  color: #00ff00;
   text-decoration: none;
   font-size: 0.75rem;
   letter-spacing: 1px;
-  border-right: 1px solid #ffffff;
+  border-right: 1px solid #00ff00;
 }
 
 .nav-grid a:last-child {
@@ -68,8 +68,8 @@ header h1 a {
 }
 
 .nav-grid a:hover {
-  background: #ffffff;
-  color: #111111;
+  background: #00ff00;
+  color: #000000;
 }
 
 main {
@@ -77,16 +77,16 @@ main {
 }
 
 a {
-  color: #ffffff;
+  color: #00ff00;
   text-decoration: underline;
 }
 
 footer {
-  border-top: 1px solid #ffffff;
+  border-top: 1px solid #00ff00;
   padding: 1.5rem 2rem;
   font-size: 0.75rem;
   letter-spacing: 1px;
-  color: #ffffff;
+  color: #00ff00;
 }
 
 .events-calendar {
@@ -95,12 +95,12 @@ footer {
 }
 
 .events-list-section {
-  border-top: 1px solid #333333;
+  border-top: 1px solid #003b00;
   padding-top: 1.5rem;
 }
 
 .events-list-section h3 {
-  color: #ffffff;
+  color: #00ff00;
   margin: 0 0 1rem;
 }
 
@@ -108,7 +108,7 @@ footer {
   list-style: none;
   padding: 0;
   margin: 0;
-  border: 1px solid #999999;
+  border: 1px solid #00aa00;
 }
 
 .events-list-section li {
@@ -116,7 +116,7 @@ footer {
   grid-template-columns: 110px 1fr;
   gap: 0 1.5rem;
   padding: 0.9rem 1rem;
-  border-bottom: 1px solid #999999;
+  border-bottom: 1px solid #00aa00;
 }
 
 .events-list-section li:last-child {
@@ -125,7 +125,7 @@ footer {
 
 .events-list-section li strong {
   font-size: 0.85rem;
-  color: #ffffff;
+  color: #00ff00;
 }
 
 .events-list-section li .event-entry {
@@ -154,9 +154,9 @@ footer {
 }
 
 .calendar-header button {
-  background: #111111;
-  color: #ffffff;
-  border: 1px solid #ffffff;
+  background: #000000;
+  color: #00ff00;
+  border: 1px solid #00ff00;
   padding: 0.4rem 0.7rem;
   cursor: pointer;
   font-family: 'Space Mono', monospace;
@@ -164,16 +164,16 @@ footer {
 }
 
 .calendar-header button:hover {
-  background: #ffffff;
-  color: #111111;
+  background: #00ff00;
+  color: #000000;
 }
 
 .calendar-grid {
   display: grid;
   grid-template-columns: repeat(7, 1fr);
   gap: 1px;
-  background: #ffffff;
-  border: 1px solid #ffffff;
+  background: #00ff00;
+  border: 1px solid #00ff00;
 }
 
 .calendar-day-label {
@@ -181,7 +181,7 @@ footer {
   font-size: 0.7rem;
   padding: 0.5rem 0;
   text-align: center;
-  background: #111111;
+  background: #000000;
 }
 
 .calendar-cell {
@@ -189,17 +189,17 @@ footer {
   min-height: 64px;
   padding: 4px;
   text-align: left;
-  background-color: #111111;
+  background-color: #000000;
 }
 
 .calendar-cell-empty {
   min-height: 64px;
-  background-color: #111111;
+  background-color: #000000;
 }
 
 .calendar-day-num {
   font-size: 0.75rem;
-  color: #ffffff;
+  color: #00ff00;
   margin-bottom: 4px;
   font-weight: 700;
 }
@@ -219,7 +219,7 @@ footer {
   color: #000000;
   padding: 2px 4px;
   line-height: 1.3;
-  border-top: 1px solid #111111;
+  border-top: 1px solid #000000;
 }
 
 .calendar-chip:first-child {
@@ -227,7 +227,7 @@ footer {
 }
 
 .form-embed {
-  border: 1px solid #ffffff;
+  border: 1px solid #00ff00;
   padding: 1.5rem;
   margin-top: 1.5rem;
 }
@@ -241,7 +241,7 @@ footer {
 .join-form label {
   font-size: 0.75rem;
   letter-spacing: 1px;
-  color: #ffffff;
+  color: #00ff00;
   font-weight: 700;
 }
 
@@ -251,8 +251,8 @@ footer {
   font-family: 'Space Mono', monospace;
   font-size: 0.9rem;
   padding: 0.6rem;
-  border: 1px solid #ffffff;
-  background: #111111;
+  border: 1px solid #00ff00;
+  background: #000000;
 }
 
 .join-form .checkbox-label {
@@ -268,17 +268,17 @@ footer {
   align-self: flex-start;
   font-size: 0.75rem;
   letter-spacing: 1px;
-  background: #111111;
-  color: #ffffff;
-  border: 1px solid #ffffff;
+  background: #000000;
+  color: #00ff00;
+  border: 1px solid #00ff00;
   padding: 0.7rem 1.2rem;
   cursor: pointer;
   font-family: 'Space Mono', monospace;
 }
 
 .join-form button:hover {
-  background: #ffffff;
-  color: #111111;
+  background: #00ff00;
+  color: #000000;
 }
 
 ol, ul {
@@ -295,13 +295,13 @@ li {
   align-items: center;
   margin-top: 1rem;
   padding-top: 1rem;
-  border-top: 1px solid #ffffff;
+  border-top: 1px solid #00ff00;
 }
 
 .sidebar-nav button {
-  background: #111111;
-  color: #ffffff;
-  border: 1px solid #ffffff;
+  background: #000000;
+  color: #00ff00;
+  border: 1px solid #00ff00;
   padding: 0.4rem 0.8rem;
   cursor: pointer;
   font-family: 'Space Mono', monospace;
@@ -309,8 +309,8 @@ li {
 }
 
 .sidebar-nav button:hover:not(:disabled) {
-  background: #ffffff;
-  color: #111111;
+  background: #00ff00;
+  color: #000000;
 }
 
 .sidebar-nav button:disabled {
@@ -321,14 +321,14 @@ li {
 .sidebar-nav span {
   font-size: 0.75rem;
   letter-spacing: 1px;
-  color: #ffffff;
+  color: #00ff00;
 }
 
 .calendar-tooltip {
   position: absolute;
   z-index: 100;
-  background: #111111;
-  border: 1px solid #ffffff;
+  background: #000000;
+  border: 1px solid #00ff00;
   padding: 10px 14px;
   font-family: 'Space Mono', monospace;
   font-size: 0.75rem;
@@ -339,7 +339,7 @@ li {
 .tooltip-event:not(:last-child) {
   margin-bottom: 8px;
   padding-bottom: 8px;
-  border-bottom: 1px solid #ffffff;
+  border-bottom: 1px solid #00ff00;
 }
 
 .home-gif {
@@ -363,17 +363,17 @@ li {
   font-family: 'Space Mono', monospace;
   font-size: 0.75rem;
   letter-spacing: 1px;
-  background: #111111;
-  color: #ffffff;
-  border: 1px solid #ffffff;
+  background: #000000;
+  color: #00ff00;
+  border: 1px solid #00ff00;
   padding: 0.8rem 1.5rem;
   cursor: pointer;
   margin-top: 1rem;
 }
 
 .ack-button:hover {
-  background: #ffffff;
-  color: #111111;
+  background: #00ff00;
+  color: #000000;
 }
 
 @media (max-width: 600px) {
@@ -395,7 +395,7 @@ li {
 
   .nav-grid a {
     flex: 1 1 50%;
-    border-bottom: 1px solid #ffffff;
+    border-bottom: 1px solid #00ff00;
   }
 
   h1 {
@@ -440,7 +440,7 @@ li {
   display: block;
   width: 22px;
   height: 2px;
-  background: #ffffff;
+  background: #00ff00;
   margin: 4px 0;
   transition: transform 0.2s ease, opacity 0.2s ease;
 }
@@ -475,7 +475,7 @@ li {
     flex-direction: column;
     text-align: left;
     margin-top: 1rem;
-    border-top: 1px solid #ffffff;
+    border-top: 1px solid #00ff00;
   }
 
   .mobile-nav.open {
@@ -483,12 +483,12 @@ li {
   }
 
   .mobile-nav a {
-    color: #ffffff;
+    color: #00ff00;
     text-decoration: none;
     font-size: 0.85rem;
     letter-spacing: 1px;
     padding: 0.9rem 0.5rem;
-    border-bottom: 1px solid #333333;
+    border-bottom: 1px solid #003b00;
   }
 
   .mobile-nav a:last-child {
@@ -502,7 +502,7 @@ li {
 }
 
 .calendar-cell.is-today {
-  border: 1px solid #ffffff;
+  border: 1px solid #00ff00;
 }
 
 .calendar-cell.is-today .calendar-day-num {
@@ -512,21 +512,21 @@ li {
 .today-label {
   font-size: 0.55rem;
   letter-spacing: 0.5px;
-  color: #ffffff;
+  color: #00ff00;
   font-weight: 700;
 }
 
 .home-next-event {
   margin-top: 2rem;
   padding-top: 1.5rem;
-  border-top: 1px solid #ffffff;
+  border-top: 1px solid #00ff00;
   text-align: center;
 }
 
 .home-next-event-label {
   font-size: 11px;
   letter-spacing: 1px;
-  color: #ffffff;
+  color: #00ff00;
   margin-bottom: 0.75rem;
 }
 
@@ -535,8 +535,8 @@ li {
   max-width: 500px;
   margin-left: auto;
   margin-right: auto;
-  border-top: 1px solid #ffffff;
-  border-bottom: 1px solid #ffffff;
+  border-top: 1px solid #00ff00;
+  border-bottom: 1px solid #00ff00;
   padding: 16px 24px;
   margin-bottom: 1rem;
 }
@@ -545,7 +545,7 @@ li {
   display: inline-block;
   font-size: 12px;
   letter-spacing: 0.5px;
-  color: #ffffff;
+  color: #00ff00;
   text-decoration: underline;
 }
 
@@ -557,18 +557,18 @@ li {
 
 .past-toggle {
   background: none;
-  border: 1px solid #ffffff;
+  border: 1px solid #00ff00;
   padding: 0.6rem 1.2rem;
   font-family: 'Space Mono', monospace;
   font-size: 0.8rem;
-  color: #ffffff;
+  color: #00ff00;
   cursor: pointer;
   margin-bottom: 1rem;
 }
 
 .past-toggle:hover {
-  background: #ffffff;
-  color: #111111;
+  background: #00ff00;
+  color: #000000;
 }
 
 .home-content p {
@@ -578,7 +578,7 @@ li {
 .page-content h3 {
   margin-top: 2rem;
   padding-bottom: 0.5rem;
-  border-bottom: 1px solid #ffffff;
+  border-bottom: 1px solid #00ff00;
 }
 
 .page-content h3:first-child {
@@ -594,7 +594,7 @@ li {
 .page-content ul li {
   position: relative;
   padding: 0.75rem 0 0.75rem 1.5rem;
-  border-bottom: 1px solid #333333;
+  border-bottom: 1px solid #003b00;
 }
 
 .page-content ul li:last-child {
@@ -607,7 +607,7 @@ li {
   left: 0;
   top: 0.75rem;
   font-size: 0.8rem;
-  color: #ffffff;
+  color: #00ff00;
 }
 
 .page-content img {
@@ -615,7 +615,7 @@ li {
   max-width: 300px;
   height: auto;
   margin: 0 auto 0.5rem;
-  border: 1px solid #ffffff;
+  border: 1px solid #00ff00;
 }
 
 
@@ -642,7 +642,7 @@ li {
   font-size: 1rem;
   margin-left: 30px;
   line-height: 1.6;
-  color: #ffffff;
+  color: #00ff00;
 }
 
 @media (max-width: 600px) {
@@ -657,7 +657,7 @@ li {
   text-align: center;
   font-size: 1rem;
   letter-spacing: 1px;
-  color: #ffffff;
+  color: #00ff00;
   margin: 1.5rem 0;
   word-break: break-all;
 }
@@ -688,12 +688,12 @@ li {
 .home-flyers h3 {
   margin: 0 0 1.5rem;
   padding-bottom: 0.5rem;
-  border-bottom: 1px solid #ffffff;
+  border-bottom: 1px solid #00ff00;
 }
 
 .home-flyers .event-preview img {
   display: block;
-  border: 1px solid #ffffff;
+  border: 1px solid #00ff00;
 }
 
 .home-flyer:first-child .event-divider {
@@ -708,19 +708,19 @@ li {
 
 .page-content hr {
   border: none;
-  border-top: 1px solid #ffffff;
+  border-top: 1px solid #00ff00;
   margin: 2.5rem 0 0;
 }
 
 .page-content .source-note {
   margin-top: 0.25rem;
   font-size: 0.65rem;
-  color: #999999;
+  color: #00aa00;
   text-align: left;
 }
 
 .page-content .source-note a {
-  color: #999999;
+  color: #00aa00;
 }
 
 .zine-feature {
@@ -760,7 +760,7 @@ li {
 }
 
 .leader {
-  border: 1px solid #ffffff;
+  border: 1px solid #00ff00;
   padding: 1.25rem 1rem;
   text-align: center;
 }
@@ -785,7 +785,7 @@ li {
 }
 
 .home-flyers-rule {
-  border-bottom: 1px solid #ffffff;
+  border-bottom: 1px solid #00ff00;
   margin: 0 0 1.5rem;
 }
 
@@ -796,11 +796,11 @@ li {
 .join-form input[type="text"],
 .join-form input[type="email"],
 .join-form textarea {
-  color: #ffffff;
-  caret-color: #ffffff;
+  color: #00ff00;
+  caret-color: #00ff00;
 }
 
 .join-form input::placeholder,
 .join-form textarea::placeholder {
-  color: #999999;
+  color: #00aa00;
 }
