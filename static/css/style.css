@@ -804,3 +804,66 @@ li {
 .join-form textarea::placeholder {
   color: #3f9a4d;
 }
+
+.mk {
+  display: inline-block;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  width: 9px;
+  height: 9px;
+  margin-right: 6px;
+  vertical-align: middle;
+  background: currentColor;
+}
+
+.mk-hollow {
+  background: transparent;
+  border: 1px solid currentColor;
+}
+
+.mk-diamond {
+  width: 8px;
+  height: 8px;
+  transform: rotate(45deg);
+}
+
+.mk-dot {
+  border-radius: 50%;
+}
+
+.calendar-chip {
+  display: flex;
+  align-items: center;
+  background: none;
+  color: inherit;
+  border-top: none;
+  font-size: 0.65rem;
+}
+
+.calendar-chip .mk {
+  width: 7px;
+  height: 7px;
+  margin-right: 4px;
+}
+
+.calendar-chip .mk-diamond {
+  width: 6px;
+  height: 6px;
+}
+
+@media (max-width: 600px) {
+  .calendar-chip {
+    font-size: 0.55rem;
+  }
+}
+
+/* event-day tint */
+.calendar-cell.has-event {
+  background-color: #0e2511;
+  background-color: color-mix(in srgb, currentColor 18%, black);
+}
+
+.calendar-cell.has-event:hover {
+  background-color: #153a1a;
+  background-color: color-mix(in srgb, currentColor 28%, black);
+}

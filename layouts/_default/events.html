@@ -30,7 +30,7 @@
   {{ hugo.Data.events | jsonify }}
 </script>
 {{ $calendarJS := resources.Get "js/calendar.js" }}
-<script src="{{ $calendarJS.RelPermalink }}"></script>
+<script src="{{ $calendarJS.RelPermalink }}?v={{ now.Unix }}"></script>
 
 <script>
 (function() {
