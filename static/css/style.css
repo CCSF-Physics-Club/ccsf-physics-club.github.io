@@ -913,3 +913,38 @@ li {
     #e6e6e6 6px
   );
 }
+
+/* home page callout (e.g. officer applications) */
+.home-callout {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.home-callout-title {
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  margin: 0 0 0.75rem;
+}
+
+.home-callout p {
+  max-width: 520px;
+  margin: 0 auto 1.25rem;
+  line-height: 1.6;
+}
+
+.home-callout-button {
+  display: inline-block;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  background: #ffffff;
+  color: #111111;
+  border: 1px solid #111111;
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+}
+
+.home-callout-button:hover {
+  background: #111111;
+  color: #ffffff;
+}
