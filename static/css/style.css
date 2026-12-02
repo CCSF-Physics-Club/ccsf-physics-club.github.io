@@ -845,3 +845,20 @@ li {
 .calendar-cell.has-event:hover {
   background-color: #e3e3e3;
 }
+
+/* events sit beside the date number (except today, which has the label) */
+.calendar-cell.has-event:not(.is-today) {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.calendar-cell.has-event:not(.is-today) .calendar-day-num {
+  margin-bottom: 0;
+  flex-shrink: 0;
+}
+
+.calendar-cell.has-event:not(.is-today) .calendar-chips {
+  flex: 1;
+  min-width: 0;
+}
