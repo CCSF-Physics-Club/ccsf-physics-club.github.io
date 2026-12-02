@@ -7,18 +7,18 @@ const calendarEl = document.getElementById('calendar');
 
 function getEventStyle(title) {
   if (title === 'General Club Meeting') {
-    return { label: 'GA Meeting', color: '#fc79b0' };
+    return { label: 'GA Meeting', kind: 'hollow' };
   }
-  if (title === 'Weekly Study Group' || title === 'First Weekly Study Group') {
-    return { label: 'Study Group', color: '#cafc79' };
+  if (title === 'Weekly Study Group') {
+    return { label: 'Study Group', kind: 'solid' };
   }
-  if (title === 'Unity Day') {
-    return { label: 'Unity Day', color: '#e02e2d' };
+  if (title === 'First Weekly Study Group') {
+    return { label: 'First Study Group', kind: 'diamond' };
   }
-  if (title === 'Robert Ferguson Observatory Camping Trip') {
-    return { label: 'RFO Camping', color: '#b9a7ff' };
+  if (title === 'Final Weekly Study Group') {
+    return { label: 'Final Study Group', kind: 'diamond' };
   }
-  return { label: title, color: '#dddddd' };
+  return { label: title, kind: 'dot' };
 }
 
 const eventsByDate = {};
@@ -90,7 +90,7 @@ function renderCalendar(month, year) {
     grid.appendChild(empty);
   }
 
-const isCurrentMonth = (month === today.getMonth() && year === today.getFullYear());
+  const isCurrentMonth = (month === today.getMonth() && year === today.getFullYear());
   const todayDate = today.getDate();
 
   for (let day = 1; day <= daysInMonth; day++) {
@@ -99,9 +99,9 @@ const isCurrentMonth = (month === today.getMonth() && year === today.getFullYear
     if (isCurrentMonth && day === todayDate) {
       cell.classList.add('is-today');
     }
-    const dateStr = `${year}-${String(month+1).padStart(2,'0')}-${String(day).padStart(2,'0')}`;
+    const dateStr = `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
 
-  const dayNum = document.createElement('div');
+    const dayNum = document.createElement('div');
     dayNum.className = 'calendar-day-num';
     if (isCurrentMonth && day === todayDate) {
       dayNum.innerHTML = day + ' <span class="today-label">Today</span>';
@@ -115,12 +115,16 @@ const isCurrentMonth = (month === today.getMonth() && year === today.getFullYear
       cell.classList.add('has-event');
       const chips = document.createElement('div');
       chips.className = 'calendar-chips';
-      dayEvents.forEach((e, i) => {
+      dayEvents.forEach(e => {
         const style = getEventStyle(e.title);
         const chip = document.createElement('div');
         chip.className = 'calendar-chip';
-        chip.style.backgroundColor = style.color;
-        chip.textContent = style.label;
+        const mark = document.createElement('span');
+        mark.className = 'mk mk-' + style.kind;
+        const text = document.createElement('span');
+        text.textContent = style.label;
+        chip.appendChild(mark);
+        chip.appendChild(text);
         chips.appendChild(chip);
       });
       cell.appendChild(chips);
@@ -128,7 +132,7 @@ const isCurrentMonth = (month === today.getMonth() && year === today.getFullYear
       cell.addEventListener('mouseenter', () => showTooltip(cell, dayEvents));
       cell.addEventListener('mouseleave', hideTooltip);
     }
-   grid.appendChild(cell);
+    grid.appendChild(cell);
   }
 
   const totalCells = firstDay + daysInMonth;

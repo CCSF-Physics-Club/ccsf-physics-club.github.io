@@ -112,22 +112,9 @@
   location: "HBB 398"
   description: "Join us for our weekly study session."
 
-- title: "Weekly Study Group"
+- title: "Final Weekly Study Group"
   date: 2026-12-08
   time: "1:00 PM - 4:30 PM"
   location: "HBB 398"
   description: "Join us for our weekly study session."
-
-- title: "General Club Meeting"
-  date: 2026-12-15
-  time: "1:00 PM - 1:30 PM"
-  location: "HBB 398"
-  description: "General meeting open to all."
-
-- title: "Weekly Study Group"
-  date: 2026-12-15
-  time: "1:30 PM - 4:30 PM"
-  location: "HBB 398"
-  description: "Join us for our weekly study session."
-
 
