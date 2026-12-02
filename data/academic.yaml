@@ -69,3 +69,72 @@
   title: "Martin Luther King Jr. Day holiday (college closed)"
   date: "2027-01-18"
   noClasses: true
+
+# ---- Spring 2027 ----
+# Source: https://www.ccsf.edu/sites/default/files/2026/document/spring-2027-instructional-calendar.pdf
+
+- label: "Flex Day"
+  title: "Flex days (no classes)"
+  date: "2027-01-14"
+  end: "2027-01-15"
+  noClasses: true
+
+- label: "First Day of Classes"
+  title: "Spring semester instruction begins"
+  date: "2027-01-19"
+
+- label: "Full Refund Deadline"
+  title: "Last day to drop or reduce units for a full enrollment fee refund"
+  date: "2027-02-01"
+
+- label: "Last Day to Add / Drop"
+  title: "Last day to add classes, and last day to drop without a W"
+  date: "2027-02-04"
+
+- label: "Lunar New Year"
+  title: "Lunar New Year (no classes)"
+  date: "2027-02-05"
+  noClasses: true
+
+- label: "Presidents' Day"
+  title: "Presidents' Day weekend (no classes, college closed)"
+  date: "2027-02-13"
+  end: "2027-02-15"
+  noClasses: true
+
+- label: "Flex Day"
+  title: "Flex day (no classes)"
+  date: "2027-03-09"
+  noClasses: true
+
+- label: "Spring Break"
+  title: "Spring recess, including Farmworkers Day on Mar 31 (no classes, college closed)"
+  date: "2027-03-29"
+  end: "2027-04-04"
+  noClasses: true
+
+- label: "Withdraw / P/NP Deadline"
+  title: "Last day to withdraw (W) and last day to request Pass/No Pass grading"
+  date: "2027-04-22"
+
+- label: "Finals"
+  title: "Final exams week"
+  date: "2027-05-19"
+  end: "2027-05-25"
+
+- label: "Last Day of Semester"
+  title: "Last day of final exams and of the spring semester"
+  date: "2027-05-26"
+
+- label: "Commencement"
+  title: "Spring 2027 Commencement"
+  date: "2027-05-27"
+
+- label: "Memorial Day"
+  title: "Memorial Day (college closed)"
+  date: "2027-05-31"
+  noClasses: true
+
+- label: "Grades Posted"
+  title: "Final grades available on myRAM"
+  date: "2027-06-09"
