@@ -867,3 +867,24 @@ li {
   background-color: #153a1a;
   background-color: color-mix(in srgb, currentColor 28%, black);
 }
+
+/* marker alignment fix */
+.mk-diamond {
+  width: 9px;
+  height: 9px;
+  transform: none;
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+
+.calendar-chip {
+  align-items: flex-start;
+}
+
+.calendar-chip .mk {
+  margin-top: 0.3em;
+}
+
+.calendar-chip .mk-diamond {
+  width: 7px;
+  height: 7px;
+}
