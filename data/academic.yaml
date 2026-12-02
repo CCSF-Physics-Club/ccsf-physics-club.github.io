@@ -1,0 +1,71 @@
+# CCSF Fall 2026 instructional calendar (full-term deadlines).
+# Source: https://www.ccsf.edu/sites/default/files/2026/document/fall-2026-instructional-calendar.pdf
+# label = short text shown in the calendar cell; title = full text in the hover box.
+# end = optional last date for multi-day entries. noClasses = true shades the day.
+
+- label: "Flex Day"
+  title: "Flex days (no classes)"
+  date: "2026-08-17"
+  end: "2026-08-18"
+  noClasses: true
+
+- label: "First Day of Classes"
+  title: "Fall semester instruction begins"
+  date: "2026-08-19"
+
+- label: "Full Refund Deadline"
+  title: "Last day to drop or reduce units for a full enrollment fee refund"
+  date: "2026-09-01"
+
+- label: "Last Day to Add / Drop"
+  title: "Last day to add classes, and last day to drop without a W"
+  date: "2026-09-04"
+
+- label: "Labor Day"
+  title: "Labor Day holiday weekend (no classes)"
+  date: "2026-09-05"
+  end: "2026-09-07"
+  noClasses: true
+
+- label: "Flex Day"
+  title: "Flex day (no classes)"
+  date: "2026-10-12"
+  noClasses: true
+
+- label: "Veterans Day"
+  title: "Veterans Day holiday (no classes, college closed)"
+  date: "2026-11-11"
+  noClasses: true
+
+- label: "Withdraw / P/NP Deadline"
+  title: "Last day to withdraw (W) and last day to request Pass/No Pass grading"
+  date: "2026-11-13"
+
+- label: "Thanksgiving"
+  title: "Thanksgiving holiday (no classes, college closed)"
+  date: "2026-11-26"
+  end: "2026-11-29"
+  noClasses: true
+
+- label: "Finals"
+  title: "Final exams week"
+  date: "2026-12-15"
+  end: "2026-12-21"
+
+- label: "Last Day of Semester"
+  title: "Last day of final exams and of the fall semester"
+  date: "2026-12-22"
+
+- label: "New Year's Day"
+  title: "New Year's Day holiday"
+  date: "2027-01-01"
+  noClasses: true
+
+- label: "Grades Posted"
+  title: "Final grades available on myRAM"
+  date: "2027-01-08"
+
+- label: "MLK Jr. Day"
+  title: "Martin Luther King Jr. Day holiday (college closed)"
+  date: "2027-01-18"
+  noClasses: true

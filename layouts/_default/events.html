@@ -29,6 +29,9 @@
 <script id="events-data" type="application/json">
   {{ hugo.Data.events | jsonify }}
 </script>
+<script id="academic-data" type="application/json">
+  {{ hugo.Data.academic | jsonify }}
+</script>
 {{ $calendarJS := resources.Get "js/calendar.js" }}
 <script src="{{ $calendarJS.RelPermalink }}?v={{ now.Unix }}"></script>
 

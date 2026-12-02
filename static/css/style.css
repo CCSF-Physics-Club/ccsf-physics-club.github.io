@@ -862,3 +862,54 @@ li {
   flex: 1;
   min-width: 0;
 }
+
+/* ---- CCSF academic calendar entries ---- */
+.calendar-grid {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.calendar-chip > span:last-child {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.calendar-chip.chip-academic {
+  color: #555555;
+  font-style: italic;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.mk-academic {
+  background: currentColor;
+}
+
+.calendar-chip .mk-academic {
+  height: 1px;
+  margin-top: 0.65em;
+}
+
+/* college-only days: white cell, label stacked under the date */
+.calendar-cell.has-event.academic-only {
+  display: block;
+  background-color: #ffffff;
+}
+
+.calendar-cell.has-event.academic-only:hover {
+  background-color: #f1f1f1;
+}
+
+.calendar-cell.has-event.academic-only .calendar-day-num {
+  margin-bottom: 4px;
+}
+
+/* no-class days (holidays, flex days) get light diagonal hatching */
+.calendar-cell.has-event.no-classes {
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent 0,
+    transparent 5px,
+    #e6e6e6 5px,
+    #e6e6e6 6px
+  );
+}

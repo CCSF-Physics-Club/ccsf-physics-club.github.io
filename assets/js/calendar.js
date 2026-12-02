@@ -5,7 +5,21 @@ if (typeof events === 'string') {
 
 const calendarEl = document.getElementById('calendar');
 
-function getEventStyle(title) {
+let academic = [];
+const academicEl = document.getElementById('academic-data');
+if (academicEl) {
+  try {
+    academic = JSON.parse(academicEl.textContent) || [];
+    if (typeof academic === 'string') academic = JSON.parse(academic) || [];
+  } catch (err) {
+    academic = [];
+  }
+}
+
+function getEventStyle(title, e) {
+  if (e && e.academic) {
+    return { label: e.label || e.title, kind: 'academic' };
+  }
   if (title === 'General Club Meeting') {
     return { label: 'GA Meeting', kind: 'hollow' };
   }
@@ -29,6 +43,20 @@ events.forEach(e => {
   eventsByDate[e.date].push(e);
 });
 
+// spread multi-day college calendar entries across each date they cover
+academic.forEach(a => {
+  const [y, m, d] = a.date.split('-').map(Number);
+  const cur = new Date(y, m - 1, d);
+  const endStr = a.end || a.date;
+  while (true) {
+    const ds = `${cur.getFullYear()}-${String(cur.getMonth() + 1).padStart(2, '0')}-${String(cur.getDate()).padStart(2, '0')}`;
+    if (ds > endStr) break;
+    if (!eventsByDate[ds]) eventsByDate[ds] = [];
+    eventsByDate[ds].push(Object.assign({}, a, { academic: true }));
+    cur.setDate(cur.getDate() + 1);
+  }
+});
+
 const today = new Date();
 let currentMonth = today.getMonth();
 let currentYear = today.getFullYear();
@@ -39,9 +67,12 @@ function showTooltip(cell, dayEvents) {
   hideTooltip();
   tooltipEl = document.createElement('div');
   tooltipEl.className = 'calendar-tooltip';
-  tooltipEl.innerHTML = dayEvents.map(e =>
-    `<div class="tooltip-event"><strong>${e.title}</strong><br>${e.time} &mdash; ${e.location}</div>`
-  ).join('');
+  tooltipEl.innerHTML = dayEvents.map(e => {
+    if (e.academic) {
+      return `<div class="tooltip-event tooltip-academic"><strong>${e.title}</strong><br>CCSF academic calendar</div>`;
+    }
+    return `<div class="tooltip-event"><strong>${e.title}</strong><br>${e.time} &mdash; ${e.location}</div>`;
+  }).join('');
   document.body.appendChild(tooltipEl);
 
   const rect = cell.getBoundingClientRect();
@@ -113,12 +144,14 @@ function renderCalendar(month, year) {
     const dayEvents = eventsByDate[dateStr];
     if (dayEvents) {
       cell.classList.add('has-event');
+      if (dayEvents.some(e => e.noClasses)) cell.classList.add('no-classes');
+      if (dayEvents.every(e => e.academic)) cell.classList.add('academic-only');
       const chips = document.createElement('div');
       chips.className = 'calendar-chips';
       dayEvents.forEach(e => {
-        const style = getEventStyle(e.title);
+        const style = getEventStyle(e.title, e);
         const chip = document.createElement('div');
-        chip.className = 'calendar-chip';
+        chip.className = 'calendar-chip' + (e.academic ? ' chip-academic' : '');
         const mark = document.createElement('span');
         mark.className = 'mk mk-' + style.kind;
         const text = document.createElement('span');
