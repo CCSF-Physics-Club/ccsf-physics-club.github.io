@@ -948,3 +948,31 @@ li {
   background: #111111;
   color: #ffffff;
 }
+
+/* flyers framed by star dividers instead of solid lines */
+.home-flyers {
+  margin-top: 0;
+}
+
+.home-flyers-rule {
+  display: none;
+}
+
+.home-flyer:first-child .event-divider {
+  display: block;
+}
+
+.home-flyer-list::after {
+  content: "・。.・゜★・.・。.・゜★・.・。.・゜★・.・。.・゜★・.・。.・゜★・.・。.・゜★・.";
+  display: block;
+  text-align: center;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  color: #111111;
+  margin: 0.5rem 0 0;
+  word-break: break-all;
+}
+
+main:has(#home-flyers:not([style*="none"])) + footer {
+  border-top: none;
+}
